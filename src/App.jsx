@@ -1,4 +1,4 @@
-import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
+import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import Introduction from './pages/Introduction';
 import ProjectDetails from './pages/ProjectDetails';
 import ProjectsArchive from './pages/ProjectsArchive';
@@ -10,7 +10,7 @@ function App() {
 
   return (
     <>
-      <Router basename="/portfolio">
+      <Router>
         <Routes>
           <Route index element={
             <>
