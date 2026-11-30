@@ -1,7 +1,7 @@
 import { useState } from "react";
-import "./../styles/Header.scss";
 import Layout from "./Layout";
-import profilePhoto from "../assets/images/profile-photo.jpeg";
+import ProfilePhoto from "./ProfilePhoto";
+import "./../styles/Header.scss";
 
 const Header = () => {
   const [menuState, setMenuState] = useState('closed');
@@ -24,7 +24,7 @@ const Header = () => {
     <>
       <Layout as="header" containerClasses="header">
         <div className="profile-card">
-          <img className="profile-card__avatar" src={profilePhoto} alt="Foto de perfil de León Cantillo" />
+          <ProfilePhoto className="profile-card__avatar" />
           <div className="profile-card__info">
             <h3 className="profile-card__name">León Cantillo</h3>
             <h4 className="profile-card__professional-title">Backend Software Developer</h4>
