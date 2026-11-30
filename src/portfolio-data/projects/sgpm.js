@@ -29,7 +29,7 @@ export default {
         { icon: TechLogos.Docker, label: "Docker" },
         { icon: TechLogos.Qicon, label: "JWT" },
         { icon: TechLogos.Qicon, label: "JPA / Hibernate" },
-        { icon: TechLogos.Maven, label: "Maven" },
+        { icon: TechLogos.Qicon, label: "Maven" },
     ],
 
     gallery: [

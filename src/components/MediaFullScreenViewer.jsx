@@ -27,10 +27,7 @@ export default function MediaFullScreenViewer({
   const wasOpenRef = useRef(false);
 
   const currentMedia = media[currentIndex];
-
-  if (!currentMedia) return null;
-
-  const isImage = currentMedia.type === "image";
+  const isImage = currentMedia?.type === "image";
 
   // sincronizar índice al abrir
   useEffect(() => {
@@ -59,12 +56,18 @@ export default function MediaFullScreenViewer({
 
   // ESC y flechas
   useEffect(() => {
-    if (!open) return;
+    if (!open || !currentMedia) return;
 
     const handleKeyDown = (e) => {
       if (e.key === "Escape") onClose();
-      if (e.key === "ArrowRight") nextImage();
-      if (e.key === "ArrowLeft") prevImage();
+      if (e.key === "ArrowRight") {
+        setZoom(false);
+        setCurrentIndex((i) => (i + 1) % media.length);
+      }
+      if (e.key === "ArrowLeft") {
+        setZoom(false);
+        setCurrentIndex((i) => (i === 0 ? media.length - 1 : i - 1));
+      }
 
       if (e.key === "Tab") {
         const focusableElements = dialogRef.current?.querySelectorAll(
@@ -87,9 +90,9 @@ export default function MediaFullScreenViewer({
 
     window.addEventListener("keydown", handleKeyDown);
     return () => window.removeEventListener("keydown", handleKeyDown);
-  }, [open, currentIndex]);
+  }, [open, currentMedia, media.length, onClose]);
 
-  if (!open) return null;
+  if (!open || !currentMedia) return null;
 
   const updateTransformOrigin = (e) => {
     if (!containerRef.current) return;
