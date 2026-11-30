@@ -23,7 +23,7 @@ const Introduction = () => {
       <Layout className="hero" id="hero">
         <h1 className="hero__name">León Cantillo</h1>
         <h2 className="hero__professional-title">Backend Software Developer</h2>
-        <p className="hero__experience">+{experienceYears - 1} años de experiencia • Especialista en arquitectura, APIs y lógica de negocio</p>
+        <p className="hero__experience">+{experienceYears - 1} años de formación y práctica • Especializado en arquitectura, APIs y lógica de negocio</p>
         <ul className="hero__networks">
           <li>
             <a className="hero__networks-button hero__networks-button--download button"
@@ -49,16 +49,16 @@ const Introduction = () => {
         <div className="about__info">
           <h2 className="about__title">Sobre mí</h2>
           <p className="about__description">
-            Soy desarrollador <b><i>backend</i></b> con <b>más de {experienceYears - 1} años de experiencia</b>. Aunque puedo construir aplicaciones completas de extremo a extremo, mi mayor fortaleza y especialización se encuentran en el backend: arquitectura, lógica de negocio, APIs y manejo de datos. Trabajo el <b><i>frontend</i></b> con un conjunto específico de tecnologías que domino, suficientes para crear interfaces funcionales y bien integradas.
+            Soy desarrollador <b><i>backend</i></b> con <b>más de {experienceYears - 1} años de formación y práctica</b> construyendo soluciones orientadas a arquitectura, lógica de negocio, APIs REST y modelado de datos relacionales. También manejo tecnologías de <b><i>frontend</i></b> como React para integrar interfaces funcionales de extremo a extremo cuando el proyecto lo requiere.
             <br /><br />
-            No me identifico plenamente con la etiqueta <i>fullstack</i>, ya que considero que no es realista abarcar todas las áreas con la misma profundidad. Prefiero definir mi perfil como un backend especializado con una visión integral del desarrollo.
+            Mi enfoque está en diseñar sistemas mantenibles, con responsabilidades claras, seguridad en la autenticación y entornos reproducibles. En distintos proyectos he asumido el diseño técnico y la coordinación del equipo, tomando decisiones de arquitectura para alinear el trabajo entre backend, base de datos y cliente.
             <br /><br />
-            Me gusta liderar equipos y he asumido el rol de <b><i>arquitecto de software</i></b> en distintos proyectos. Aunque no ostento ese título de forma oficial, mi comprensión completa del panorama técnico me permite tomar decisiones sólidas y coordinar de manera eficiente las distintas áreas de trabajo.
+            <small>Nota sobre GitHub: además de mi cuenta principal (<a href="https://github.com/leoncantillo/" target="_blank" rel="noopener noreferrer">@leoncantillo</a>), algunos de mis proyectos académicos y APIs están alojados en mi cuenta secundaria (<a href="https://github.com/ldcantillom/" target="_blank" rel="noopener noreferrer">@ldcantillom</a>).</small>
           </p>
         </div>
         <div className="about__photo">
           <picture>
-            <img src={profilePhoto} alt="profile-photo" />
+            <img src={profilePhoto} alt="Fotografía de León Cantillo" />
           </picture>
         </div>
       </Layout>
