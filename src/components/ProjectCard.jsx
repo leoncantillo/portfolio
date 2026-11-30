@@ -1,16 +1,15 @@
 import { Link } from 'react-router-dom';
-import CurvedScrollbar from './CurvedScrollbar';
 import TechItem from './TechItem';
 
 const ProjectCard = ({ project }) => {
   return (
-    <CurvedScrollbar as="article" className="project-card">
+    <article className="project-card">
       <header className="project-card__header">
         <picture>
           <img
             className='featured-photo'
             src={project.featured.src}
-            alt={`Featured image of the ${project.title} project.`}
+            alt={project.featured?.alt || `Imagen destacada del proyecto ${project.title}.`}
           />
         </picture>
         <h3 className="project-card__title">
@@ -41,11 +40,11 @@ const ProjectCard = ({ project }) => {
       </section>
 
       <footer className="project-card__actions">
-        <Link to={`/projects/${project.slug}`}>
-          Ver más
+        <Link className="button" to={`/projects/${project.slug}`}>
+          Ver más →
         </Link>
       </footer>
-    </CurvedScrollbar>
+    </article>
   );
 };
 

@@ -18,23 +18,24 @@ const ProjectDetails = () => {
     (p) => p.slug === `${slug}`
   );
 
+  useEffect(() => {
+    if (!project) return;
+    window.scrollTo({
+      top: 0,
+      behavior: "smooth"
+    });
+  }, [project]);
+
   if (!project) {
     return <Navigate to="/404" replace />;
   }
-
-  useEffect(() => {
-    window.scrollTo({
-      top: 0,
-      behavior: "smooth" // opcional
-    });
-  }, [project]);
 
   const currentIndex = projects.findIndex(
     (p) => p.id === project.id
   );
 
   const prevProject =
-    project.id > 1 && currentIndex > 0
+    currentIndex > 0
       ? projects[currentIndex - 1]
       : null;
 
@@ -52,8 +53,15 @@ const ProjectDetails = () => {
     <Layout as='article' className="project-details">
       {/* Header */}
       <header className="project-details__header">
-        <input type="checkbox" name="show-featured-image" id="show-featured-image" />
-        <label htmlFor="show-featured-image" className="glitch-wrapper">
+        <button
+          type="button"
+          className="glitch-wrapper"
+          aria-label={`Ampliar imagen destacada de ${project.title}`}
+          onClick={() => {
+            setIndexGallery(0);
+            setOpenGallery(true);
+          }}
+        >
           <picture>
             <source srcSet={project.featured.src} />
 
@@ -65,7 +73,7 @@ const ProjectDetails = () => {
             />
           </picture>
           <PixelGlitchImage imgRef={featuredImgRef} />
-        </label>
+        </button>
 
         <h1>{project.title}</h1>
         <p>{project.complete_description}</p>
@@ -182,7 +190,7 @@ const ProjectDetails = () => {
 
       {/* Enlaces */}
       {project.links?.length > 0 && (
-        <footer className="project-details__links">
+        <section className="project-details__links">
           <h2>Enlaces</h2>
 
           <ul>
@@ -200,8 +208,12 @@ const ProjectDetails = () => {
               </li>
             ))}
           </ul>
+        </section>
+      )}
 
-          <nav className="project-details__pagination">
+      {(prevProject || nextProject) && (
+        <footer className="project-details__footer">
+          <nav className="project-details__pagination" aria-label="Navegación entre proyectos">
             {prevProject && (
               <Link
                 to={`/projects/${prevProject.slug}`}

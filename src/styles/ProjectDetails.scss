@@ -5,26 +5,26 @@
     $featured-img-minor-border: 10px;
     
     .section-layout {
-        padding-top: 0;
-        max-width: 600px;
+        padding-top: 20px;
+        max-width: 820px;
     }
-
-    input[name=show-featured-image] { display: none; }
 
     .glitch-wrapper {
         display: block;
-        border-bottom-left-radius: $featured-img-major-border;
-        border-bottom-right-radius: $featured-img-major-border;
-        cursor: pointer;
-        max-height: 100px;
+        width: 100%;
+        padding: 0;
+        border: none;
+        border-radius: $featured-img-minor-border;
+        box-shadow: $global-shadow-block;
+        cursor: zoom-in;
+        max-height: 360px;
         overflow: hidden;
         position: relative;
-        transition: border-radius 0.4s ease,
-                    margin-top .3s ease,
-                    max-height .3s ease-out,
-                    transform .3s ease;
+        transition: transform .3s ease;
 
         .featured-photo {
+            display: block;
+            max-height: 360px;
             object-fit: cover;
             width: 100%;
         }
@@ -37,33 +37,10 @@
         }
 
         &:hover {
-            box-shadow: $global-shadow-block;
+            transform: scale(1.01);
             
             .glitch-canvas { opacity: 0; }
         }
-
-        .expand-image__button--expand {
-            visibility: hidden;
-            position: absolute;
-                right: 5px;
-                top: 5px;
-        }
-
-        .expand-image__button--close {
-            display: flex;
-                place-items: center;
-                justify-content: center;
-            width: 40px;
-        }
-    }
-
-    input[name=show-featured-image]:checked + .glitch-wrapper {
-        border-radius: $featured-img-minor-border;
-        box-shadow: $global-shadow-block;
-        margin-top: 20px;
-        max-height: 1000px;
-        
-        .expand-image__button--expand { visibility: visible; }
     }
 
     .project-details__role {
