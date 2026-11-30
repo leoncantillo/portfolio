@@ -9,7 +9,7 @@ const Contact = () => {
 
   const returnUrl = typeof window === 'undefined'
     ? ''
-    : `${window.location.origin}${window.location.pathname}#contact`;
+    : `${window.location.origin}${window.location.pathname}#/`;
 
   const handleCopyEmail = async () => {
     try {

@@ -14,6 +14,12 @@ const Header = () => {
     setMenuState('closed');
   };
 
+  const handleNavClick = (event, sectionId) => {
+    event.preventDefault();
+    closeMenu();
+    document.getElementById(sectionId)?.scrollIntoView({ behavior: 'smooth' });
+  };
+
   return (
     <>
       <Layout as="header" containerClasses="header">
@@ -39,10 +45,10 @@ const Header = () => {
         </div>
         <nav className={`navbar${menuState === "opened" ? " navbar--menu-opened" : ""}`}>
           <ul className="navbar__list">
-            <li className="navbar__item"><a href="#about" className="navbar__link" onClick={closeMenu}>Sobre mí</a></li>
-            <li className="navbar__item"><a href="#skills" className="navbar__link" onClick={closeMenu}>Habilidades</a></li>
-            <li className="navbar__item"><a href="#projects" className="navbar__link" onClick={closeMenu}>Proyectos</a></li>
-            <li className="navbar__item"><a href="#contact" className="navbar__link" onClick={closeMenu}>Contacto</a></li>
+            <li className="navbar__item"><a href="#about" className="navbar__link" onClick={(e) => handleNavClick(e, 'about')}>Sobre mí</a></li>
+            <li className="navbar__item"><a href="#skills" className="navbar__link" onClick={(e) => handleNavClick(e, 'skills')}>Habilidades</a></li>
+            <li className="navbar__item"><a href="#projects" className="navbar__link" onClick={(e) => handleNavClick(e, 'projects')}>Proyectos</a></li>
+            <li className="navbar__item"><a href="#contact" className="navbar__link" onClick={(e) => handleNavClick(e, 'contact')}>Contacto</a></li>
           </ul>
         </nav>
       </Layout>
