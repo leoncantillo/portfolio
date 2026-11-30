@@ -15,15 +15,16 @@
 }
 
 html.light {
-  --color-text: #213547;
+  --color-text: #1e293b;
   --color-bg: #ffffff;
-  --color-bg-2: #c7ecf7;
-  --color-link-hover: #747bff;
-  --button-bg: #3be483;
-  --button-bg-2: #f9f9f9;
-  --input-border: #dbdbdb;
-  --card-border: #eee;
+  --color-bg-2: #eef6fb;
+  --color-link: #3b49df;
+  --color-link-hover: #2d38b8;
+  --button-bg: #a7f3d0;
+  --button-bg-2: #f1f5f9;
+  --input-border: #cbd5e1;
+  --card-border: #e2e8f0;
 
-  --palet-color-1: #2f5e43;
-  --palet-color-2: #3C433F;
+  --palet-color-1: #1f5138;
+  --palet-color-2: #334155;
 }
