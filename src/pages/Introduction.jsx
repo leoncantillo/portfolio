@@ -2,9 +2,9 @@ import Header from '../components/Header';
 import Layout from '../components/Layout';
 import Skills from '../sections/Skills';
 import Projects from '../sections/Projects';
+import ProfilePhoto from '../components/ProfilePhoto';
 import Contact from '../sections/Contact';
 import '../styles/Introduction.scss';
-import profilePhoto from '../assets/images/profile-photo.jpeg';
 import './../styles/section_hero.scss';
 import './../styles/section_about.scss';
 import './../styles/section_skills.scss';
@@ -58,7 +58,7 @@ const Introduction = () => {
         </div>
         <div className="about__photo">
           <picture>
-            <img src={profilePhoto} alt="Fotografía de León Cantillo" />
+            <ProfilePhoto />
           </picture>
         </div>
       </Layout>
