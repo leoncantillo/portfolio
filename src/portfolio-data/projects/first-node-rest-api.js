@@ -9,7 +9,7 @@ export default {
   featured: {
     src: media.cover,
     type: "image",
-    alt: "",
+    alt: "First Node REST API · Arquitectura modular con Node.js y Express",
   },
   title: "First Node REST API",
   brief_description:

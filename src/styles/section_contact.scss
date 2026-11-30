@@ -1,16 +1,24 @@
 @use './tokens' as *;
 
+.contact__direct {
+    display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+    padding-top: 12px;
+}
+
 .contact__form {
     display: grid;
         gap: 20px;
-        grid-template-columns: auto auto auto;
-    padding-top: 40px; 
+        grid-template-columns: repeat(2, 1fr);
+    padding-top: 24px; 
 
         .contact__input,
         .contact__textarea {
             border: 2px var(--input-border) solid;
             border-radius: $global-minor-radius;
-            padding: 10px;
+            color: var(--color-text);
+            padding: 10px 12px;
 
             &:focus-visible {
                 border: 2px var(--color-link) solid;
@@ -19,12 +27,13 @@
         }
 
         .contact__textarea {
-            grid-column: span 3;
+            grid-column: 1 / -1;
+            resize: vertical;
         }
 
         .contact__button {
-            grid-column: 3 / 4;
-            grid-row: 1;
+            grid-column: 1 / -1;
+            justify-self: start;
         }
 
         .contact__honeypot {
@@ -46,15 +55,10 @@
 
 @media (max-width: 768px) {
     .contact__form {
-        .contact__input,
-        .contact__textarea,
-        .contact__button {
-            grid-column: 1 / span 3;
-        }
+        grid-template-columns: 1fr;
 
         .contact__button {
-            grid-column-end: 2;
-            grid-row: 4;
+            justify-self: stretch;
         }
     }
 }

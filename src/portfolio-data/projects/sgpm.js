@@ -16,7 +16,7 @@ export default {
     "API REST desarrollada con Spring Boot para la gestión de parqueaderos, usuarios, reservas y control de acceso mediante autenticación JWT.",
 
     complete_description:
-    "SGPM (Sistema de Gestión de Parqueaderos) es un proyecto académico desarrollado con Spring Boot siguiendo una arquitectura en capas. La aplicación expone una API REST para administrar usuarios, motocicletas, espacios de parqueo, reservas, registros de ingreso y sanciones. Implementa autenticación y autorización mediante JWT y Spring Security, persistencia con Spring Data JPA sobre PostgreSQL y un diseño orientado a entidades relacionadas. Si bien presenta oportunidades de mejora y aspectos que podrían optimizarse, cumple con los objetivos planteados y constituye una base sólida para futuras iteraciones. Si bien presenta oportunidades de mejora y aspectos que podrían optimizarse, cumple con los objetivos planteados y constituye una base sólida para futuras iteraciones. Si bien presenta oportunidades de mejora y aspectos que podrían optimizarse, cumple con los objetivos planteados y constituye una base sólida para futuras iteraciones.",
+    "SGPM (Sistema de Gestión de Parqueaderos) es un proyecto académico desarrollado con Spring Boot siguiendo una arquitectura en capas. La aplicación expone una API REST para administrar usuarios, motocicletas, espacios de parqueo, reservas, registros de ingreso y sanciones. Implementa autenticación y autorización mediante JWT y Spring Security, persistencia con Spring Data JPA sobre PostgreSQL y un diseño orientado a entidades relacionadas. Si bien presenta oportunidades de mejora y aspectos que podrían optimizarse, cumple con los objetivos planteados y constituye una base sólida para futuras iteraciones.",
 
     role: "Backend Developer",
 
@@ -29,7 +29,7 @@ export default {
         { icon: TechLogos.Docker, label: "Docker" },
         { icon: TechLogos.Qicon, label: "JWT" },
         { icon: TechLogos.Qicon, label: "JPA / Hibernate" },
-        { icon: TechLogos.Maven, label: "Maven" },
+        { icon: TechLogos.Qicon, label: "Maven" },
     ],
 
     gallery: [

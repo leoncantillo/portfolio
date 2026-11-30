@@ -15,20 +15,10 @@
         border-radius: $global-major-radius;
         box-shadow: $global-shadow-block;
         padding: 10px 20px;
-        transition: transform .3s ease;
-
-        .skills__subtitle,
-        .skills__list { transition: transform .3s ease; }
+        transition: transform .25s ease;
 
         &:hover {
-            transform: scale(.98);
-        }
-
-        &:hover .skills__subtitle {
-            transform: scale(1.1);
-        }
-        &:hover .skills__list {
-            transform: scale(.98);
+            transform: translateY(-2px);
         }
     }
 
