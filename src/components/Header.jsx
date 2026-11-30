@@ -18,27 +18,31 @@ const Header = () => {
     <>
       <Layout as="header" containerClasses="header">
         <div className="profile-card">
-          <img src={profilePhoto} alt="profile-photo" />
+          <img className="profile-card__avatar" src={profilePhoto} alt="Foto de perfil de León Cantillo" />
           <div className="profile-card__info">
             <h3 className="profile-card__name">León Cantillo</h3>
-            <h4 className="profile-card__professional-title">Software Developer</h4>
+            <h4 className="profile-card__professional-title">Backend Software Developer</h4>
           </div>
         </div>
         <div className="burguer-menu-button">
-          <label className="burger" htmlFor="burger">
-            <input type="checkbox" id="burger"
-              checked={menuState === "opened"} onChange={toggleMenuState} />
+          <button
+            type="button"
+            className="burger"
+            aria-expanded={menuState === "opened"}
+            aria-label={menuState === "opened" ? "Cerrar menú de navegación" : "Abrir menú de navegación"}
+            onClick={toggleMenuState}
+          >
             <span></span>
             <span></span>
             <span></span>
-          </label>
+          </button>
         </div>
         <nav className={`navbar${menuState === "opened" ? " navbar--menu-opened" : ""}`}>
           <ul className="navbar__list">
-            <li className="navbar__item"><a href="#about" className="navbar__link">Sobre mí</a></li>
-            <li className="navbar__item"><a href="#skills" className="navbar__link">Habilidades</a></li>
-            <li className="navbar__item"><a href="#projects" className="navbar__link">Proyectos</a></li>
-            <li className="navbar__item"><a href="#contact" className="navbar__link">Contacto</a></li>
+            <li className="navbar__item"><a href="#about" className="navbar__link" onClick={closeMenu}>Sobre mí</a></li>
+            <li className="navbar__item"><a href="#skills" className="navbar__link" onClick={closeMenu}>Habilidades</a></li>
+            <li className="navbar__item"><a href="#projects" className="navbar__link" onClick={closeMenu}>Proyectos</a></li>
+            <li className="navbar__item"><a href="#contact" className="navbar__link" onClick={closeMenu}>Contacto</a></li>
           </ul>
         </nav>
       </Layout>
