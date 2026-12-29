@@ -23,9 +23,17 @@ export default function PixelGlitchImage({
       canvas.height = height;
 
       ctx.clearRect(0, 0, width, height);
-      drawImageCover(ctx, img, 0, 0, width, height);
 
-      const imageData = ctx.getImageData(0, 0, width, height);
+      let imageData;
+      try {
+        drawImageCover(ctx, img, 0, 0, width, height);
+        imageData = ctx.getImageData(0, 0, width, height);
+      } catch {
+        // Cross-origin image without CORS (or broken): skip the effect.
+        ctx.clearRect(0, 0, width, height);
+        return;
+      }
+
       const data = imageData.data;
 
       for (let y = 0; y < height; y += blockSize) {

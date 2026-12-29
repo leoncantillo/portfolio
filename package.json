@@ -9,7 +9,9 @@
     "deploy": "gh-pages -d dist",
     "lint": "eslint .",
     "lint:fix": "eslint --fix",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "snapshot": "node scripts/update-snapshot.mjs",
+    "test": "node --test"
   },
   "dependencies": {
     "react": "^19.1.0",

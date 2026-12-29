@@ -1,4 +1,4 @@
-const ProfilePhoto = (prompts) => {
+const ProfilePhoto = () => {
     return (
         <img
             className="profile-card__avatar"

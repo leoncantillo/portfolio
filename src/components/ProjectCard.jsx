@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import TechItem from './TechItem';
+import CompletionDate from './CompletionDate';
 
 const ProjectCard = ({ project }) => {
   return (
@@ -23,6 +24,8 @@ const ProjectCard = ({ project }) => {
         <p className="project-card__role">
           {project.role}
         </p>
+
+        <CompletionDate className="project-card__date" month={project.completed_at} />
       </header>
 
       <section className="project-card__tech">

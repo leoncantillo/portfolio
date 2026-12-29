@@ -1,9 +1,11 @@
-import { projects } from '../portfolio-data/projects.data';
+import { usePortfolio } from '../context/PortfolioContext';
 import Layout from '../components/Layout';
 import ProjectCard from '../components/ProjectCard';
 import '../styles/section_projects.scss';
 
 const ProjectsArchive = () => {
+  const { projects } = usePortfolio();
+
   return (
     <Layout as="main" id="projects" className="projects projects-archive">
       <header className="projects-archive__header">
@@ -12,7 +14,7 @@ const ProjectsArchive = () => {
       </header>
 
       {projects.map((project) => (
-        <ProjectCard key={project.id} project={project} />
+        <ProjectCard key={project.slug} project={project} />
       ))}
     </Layout>
   );

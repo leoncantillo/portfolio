@@ -1,15 +1,17 @@
-import { projects } from "../portfolio-data/projects.data";
+import { usePortfolio } from "../context/PortfolioContext";
 import { Link, Navigate, useParams } from "react-router-dom";
 import PixelGlitchImage from '../components/PixelGlitchImage';
 import { useEffect, useRef, useState } from "react";
 import MediaFullScreenViewer from "../components/MediaFullScreenViewer";
 import TechItem from '../components/TechItem';
+import CompletionDate from '../components/CompletionDate';
 import Layout from "../components/Layout";
 import '../styles/ProjectDetails.scss';
 import ImageCarousel from "../components/ImageCarousel";
 
 const ProjectDetails = () => {
   const { slug } = useParams();
+  const { projects, projectsStatus } = usePortfolio();
   const featuredImgRef = useRef();
   const [openGallery, setOpenGallery] = useState(false);
   const [indexGallery, setIndexGallery] = useState(0);
@@ -18,20 +20,40 @@ const ProjectDetails = () => {
     (p) => p.slug === `${slug}`
   );
 
+  // Depends on the slug, not the object: refreshed data must not move the reader.
+  const hasProject = Boolean(project);
+
   useEffect(() => {
-    if (!project) return;
+    if (!hasProject) return;
     window.scrollTo({
       top: 0,
       behavior: "smooth"
     });
-  }, [project]);
+  }, [slug, hasProject]);
 
   if (!project) {
+    if (projectsStatus === "loading") {
+      return (
+        <Layout as="main" className="project-details">
+          <p role="status">Cargando proyecto…</p>
+        </Layout>
+      );
+    }
+
+    if (projectsStatus === "error") {
+      return (
+        <Layout as="main" className="project-details">
+          <p role="alert">No se pudo cargar el proyecto. Inténtalo de nuevo más tarde.</p>
+          <Link to="/">Volver al inicio</Link>
+        </Layout>
+      );
+    }
+
     return <Navigate to="/404" replace />;
   }
 
   const currentIndex = projects.findIndex(
-    (p) => p.id === project.id
+    (p) => p.slug === project.slug
   );
 
   const prevProject =
@@ -72,12 +94,13 @@ const ProjectDetails = () => {
               alt={project.featured.alt}
             />
           </picture>
-          <PixelGlitchImage imgRef={featuredImgRef} />
+          <PixelGlitchImage key={project.featured.src} imgRef={featuredImgRef} />
         </button>
 
         <h1>{project.title}</h1>
         <p>{project.complete_description}</p>
         <p className="project-details__role">{project.role}</p>
+        <CompletionDate className="project-details__date" month={project.completed_at} />
       </header>
 
       {/* Arquitectura */}

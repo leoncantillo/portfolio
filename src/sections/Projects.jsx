@@ -1,11 +1,13 @@
 import { Link } from 'react-router-dom';
-import { projects } from '../portfolio-data/projects.data';
+import { usePortfolio } from '../context/PortfolioContext';
 import ProjectCard from '../components/ProjectCard';
 import Layout from '../components/Layout';
 import '../styles/section_projects.scss';
 
 
 const Projects = () => {
+  const { projects } = usePortfolio();
+
   return (
     <Layout id="projects" className="projects">
       <div className="projects__header">
@@ -17,7 +19,7 @@ const Projects = () => {
       
       {projects.map((project) => (
         <ProjectCard
-          key={project.id}
+          key={project.slug}
           project={project}
         />
       ))}

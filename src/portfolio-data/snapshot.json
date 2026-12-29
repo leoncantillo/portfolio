@@ -1,0 +1,582 @@
+{
+  "projects": [
+    {
+      "id": 3,
+      "slug": "3d-solar-system",
+      "featured": {
+        "src": "projects/solar-system-3d/cover.png",
+        "type": "image",
+        "alt": "Sistema Solar 3D"
+      },
+      "title": "Sistema Solar 3D",
+      "brief_description": "Aplicación web interactiva que representa el sistema solar en 3D, permitiendo explorar los planetas mediante animaciones fluidas y una visualización espacial realista.",
+      "complete_description": "Sistema Solar 3D es una aplicación web desarrollada con React y Three.js que simula el comportamiento y la disposición de los planetas del sistema solar en un entorno tridimensional. El proyecto se enfoca en ofrecer una experiencia visual inmersiva, donde el usuario puede observar las órbitas, rotaciones y escalas relativas de los planetas, así como interactuar con la escena mediante eventos como el desplazamiento, el zoom y la selección de objetos. La arquitectura del proyecto prioriza el rendimiento y la optimización del renderizado, asegurando una ejecución fluida incluso en dispositivos con recursos limitados.",
+      "role": "Frontend Developer",
+      "architecture": "Monolito",
+      "tech": [
+        {
+          "icon": "JavaScript",
+          "label": "JavaScript"
+        },
+        {
+          "icon": "Nodejs",
+          "label": "Node.js"
+        },
+        {
+          "icon": "React",
+          "label": "React.js"
+        },
+        {
+          "icon": "Threejs",
+          "label": "Three.js"
+        },
+        {
+          "icon": "Vite",
+          "label": "Vite"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "projects/solar-system-3d/01-vista-enfocada-a-mercurio.png",
+          "alt": "Vista enfocada a Mercurio",
+          "type": "image"
+        },
+        {
+          "src": "projects/solar-system-3d/02-vista-enfocada-a-jupiter.png",
+          "alt": "Vista enfocada a Jupiter",
+          "type": "image"
+        },
+        {
+          "src": "projects/solar-system-3d/03-texto-en-3d.png",
+          "alt": "Texto en 3D",
+          "type": "image"
+        }
+      ],
+      "challenges": [
+        "Sincronizar las animaciones orbitales y rotacionales de todos los planetas para mantener coherencia visual.",
+        "Optimizar el renderizado 3D para reducir el consumo de recursos y mejorar el rendimiento.",
+        "Gestionar correctamente el ciclo de vida de los objetos 3D dentro de un entorno React."
+      ],
+      "impact": "El proyecto permitió demostrar la viabilidad de integrar gráficos 3D complejos en aplicaciones web modernas, mejorando la experiencia de usuario y sirviendo como base para futuros desarrollos educativos e interactivos.",
+      "learnings": [
+        "Renderizado y manipulación de texto 3D.",
+        "Creación y gestión de objetos 3D con Three.js.",
+        "Animación basada en eventos y control del estado visual.",
+        "Optimización de escenas 3D para aplicaciones web."
+      ],
+      "links": [
+        {
+          "label": "Repositorio",
+          "url": "https://github.com/leoncantillo/learning_threejs",
+          "icon": "fa-brands fa-github"
+        },
+        {
+          "label": "Demo",
+          "url": "https://leoncantillo.github.io/learning_threejs/#/practice_3",
+          "icon": "fa-solid fa-pager"
+        }
+      ],
+      "completed_at": "2025-08"
+    },
+    {
+      "id": 5,
+      "slug": "sgpm-parking-management-system",
+      "featured": {
+        "src": "projects/sgpm/cover.png",
+        "type": "image",
+        "alt": "SGPM · Sistema de Gestión de Parqueaderos"
+      },
+      "title": "SGPM · Sistema de Gestión de Parqueaderos",
+      "brief_description": "API REST desarrollada con Spring Boot para la gestión de parqueaderos, usuarios, reservas y control de acceso mediante autenticación JWT.",
+      "complete_description": "SGPM (Sistema de Gestión de Parqueaderos) es un proyecto académico desarrollado con Spring Boot siguiendo una arquitectura en capas. La aplicación expone una API REST para administrar usuarios, motocicletas, espacios de parqueo, reservas, registros de ingreso y sanciones. Implementa autenticación y autorización mediante JWT y Spring Security, persistencia con Spring Data JPA sobre PostgreSQL y un diseño orientado a entidades relacionadas. Si bien presenta oportunidades de mejora y aspectos que podrían optimizarse, cumple con los objetivos planteados y constituye una base sólida para futuras iteraciones.",
+      "role": "Backend Developer",
+      "architecture": "Arquitectura en capas (Controller · Service · Repository · Entity)",
+      "tech": [
+        {
+          "icon": "Java",
+          "label": "Java 21"
+        },
+        {
+          "icon": "Spring",
+          "label": "Spring Boot"
+        },
+        {
+          "icon": "PostgreSQL",
+          "label": "PostgreSQL"
+        },
+        {
+          "icon": "Docker",
+          "label": "Docker"
+        },
+        {
+          "icon": "Qicon",
+          "label": "JWT"
+        },
+        {
+          "icon": "Qicon",
+          "label": "JPA / Hibernate"
+        },
+        {
+          "icon": "Qicon",
+          "label": "Maven"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "projects/sgpm/01-api-test-endpoint-login.png",
+          "alt": "API test endpoint login",
+          "type": "image"
+        },
+        {
+          "src": "projects/sgpm/02-api-test-endpoint-signup.png",
+          "alt": "API test endpoint signup",
+          "type": "image"
+        },
+        {
+          "src": "projects/sgpm/03-api-test-endpoint-reservas.png",
+          "alt": "API test endpoint reservas",
+          "type": "image"
+        },
+        {
+          "src": "projects/sgpm/04-api-test-endpoint-usuarios.png",
+          "alt": "API test endpoint usuarios",
+          "type": "image"
+        },
+        {
+          "src": "projects/sgpm/05-api-test-endpoint-motos.png",
+          "alt": "API test endpoint motos",
+          "type": "image"
+        },
+        {
+          "src": "projects/sgpm/06-api-test-endpoint-espacios.png",
+          "alt": "API test endpoint espacios",
+          "type": "image"
+        }
+      ],
+      "challenges": [
+        "Diseño de un modelo relacional con múltiples entidades y relaciones.",
+        "Implementación de autenticación y autorización con JWT y Spring Security.",
+        "Gestión de reservas y disponibilidad de espacios de parqueo.",
+        "Modelado correcto de relaciones JPA (OneToMany, ManyToMany e herencia).",
+        "Contenerización de la base de datos con Docker para facilitar el desarrollo."
+      ],
+      "impact": "El proyecto ha fortalecido mis conocimientos en desarrollo backend con Spring Boot, modelado de bases de datos relacionales, seguridad con JWT y resolución de problemas relacionados con JPA e Hibernate. Aunque ya cuenta con funcionalidades operativas, continúa evolucionando con mejoras en arquitectura, validaciones y cobertura funcional.",
+      "learnings": [
+        "Diseño de APIs REST con Spring Boot.",
+        "Autenticación y autorización con Spring Security y JWT.",
+        "Persistencia de datos mediante Spring Data JPA e Hibernate.",
+        "Modelado de relaciones complejas en PostgreSQL.",
+        "Uso de Docker para el entorno de desarrollo.",
+        "Depuración y resolución de problemas relacionados con ORM y bases de datos."
+      ],
+      "links": [
+        {
+          "label": "Repositorio",
+          "url": "https://github.com/ldcantillom/sgpm-api",
+          "icon": "fa-brands fa-github"
+        }
+      ],
+      "completed_at": "2025-05"
+    },
+    {
+      "id": 4,
+      "slug": "first-node-rest-api",
+      "featured": {
+        "src": "projects/first-node-rest-api/cover.png",
+        "type": "image",
+        "alt": "First Node REST API · Arquitectura modular con Node.js y Express"
+      },
+      "title": "First Node REST API",
+      "brief_description": "Primera API REST desarrollada con Node.js, Express y PostgreSQL, aplicando una arquitectura modular y operaciones CRUD reutilizables.",
+      "complete_description": "First Node REST API es un proyecto de aprendizaje personal desarrollado con el objetivo de comprender el desarrollo de APIs REST utilizando Node.js y Express. La aplicación implementa dos recursos (usuarios y clientes) mediante una arquitectura organizada por capas, separando rutas, controladores y acceso a datos. La persistencia se realiza sobre PostgreSQL utilizando consultas SQL parametrizadas con el paquete pg, mientras que Docker Compose facilita la creación del entorno de desarrollo. El proyecto incorpora una capa de acceso a datos reutilizable para operaciones CRUD, manejo centralizado de respuestas y gestión de errores, sirviendo como base para el desarrollo de proyectos backend posteriores.",
+      "role": "Backend Developer",
+      "architecture": "REST API · Layered Architecture (Routes · Controllers · Data Access)",
+      "tech": [
+        {
+          "icon": "Nodejs",
+          "label": "Node.js"
+        },
+        {
+          "icon": "Expressjs",
+          "label": "Express"
+        },
+        {
+          "icon": "PostgreSQL",
+          "label": "PostgreSQL"
+        },
+        {
+          "icon": "Docker",
+          "label": "Docker"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "projects/first-node-rest-api/01-api-test-get-endpoint-clients.png",
+          "alt": "Api test (get) endpoint clients",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/02-api-test-get-endpoint-clients-con-id.png",
+          "alt": "Api test (get) endpoint clients con ID",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/03-api-test-get-endpoint-clients-id-no-encontrado.png",
+          "alt": "Api test (get) endpoint clients - ID no encontrado",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/04-api-test-post-endpoint-clients.png",
+          "alt": "Api test (post) endpoint clients",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/05-api-test-post-update-endpoint-clients.png",
+          "alt": "Api test (post⁄update) endpoint clients",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/06-api-test-delete-endpoint-clients.png",
+          "alt": "Api test (delete) endpoint clients",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/07-api-test-get-endpoint-users.png",
+          "alt": "Api test (get) endpoint users",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/08-api-test-get-endpoint-users.png",
+          "alt": "Api test (get) endpoint users",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/09-api-test-get-endpoint-users-id-no-encontrado.png",
+          "alt": "Api test (get) endpoint users - ID no encontrado",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/10-api-test-post-endpoint-users.png",
+          "alt": "Api test (post) endpoint users",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/11-api-test-post-endpoint-users-registro-exitoso.png",
+          "alt": "Api test (post) endpoint users registro exitoso",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/12-api-test-post-endpoint-users-datos-incompletos.png",
+          "alt": "Api test (post) endpoint users - datos incompletos",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/13-api-test-delete-endpoint-users.png",
+          "alt": "Api test (delete) endpoint users",
+          "type": "image"
+        },
+        {
+          "src": "projects/first-node-rest-api/14-api-test-delete-endpoint-users-id-no-encontrado.png",
+          "alt": "Api test (delete) endpoint users - ID no encontrado",
+          "type": "image"
+        }
+      ],
+      "challenges": [
+        "Diseñar una arquitectura modular separando rutas, controladores y acceso a datos.",
+        "Construir una capa de acceso a datos reutilizable para múltiples entidades.",
+        "Implementar operaciones CRUD utilizando consultas SQL parametrizadas.",
+        "Gestionar errores y respuestas de forma centralizada.",
+        "Configurar un entorno de desarrollo reproducible con Docker Compose y PostgreSQL."
+      ],
+      "impact": "Este proyecto marcó mi transición al desarrollo backend con Node.js y Express, permitiéndome comprender la estructura de una API REST, la organización del código por responsabilidades y la integración con PostgreSQL en un entorno moderno de desarrollo.",
+      "learnings": [
+        "Desarrollo de APIs REST utilizando Node.js y Express.",
+        "Organización de proyectos backend mediante una arquitectura por capas.",
+        "Integración de Express con PostgreSQL mediante el paquete pg.",
+        "Diseño de componentes reutilizables para operaciones CRUD.",
+        "Implementación de manejo centralizado de respuestas y errores.",
+        "Uso de Docker Compose para crear entornos de desarrollo consistentes.",
+        "Configuración de proyectos Node.js utilizando ES Modules."
+      ],
+      "links": [
+        {
+          "label": "Repositorio Api",
+          "url": "https://github.com/leoncantillo/first-node-rest-api",
+          "icon": "fa-brands fa-github"
+        }
+      ],
+      "completed_at": "2025-02"
+    },
+    {
+      "id": 2,
+      "slug": "reservasuno-airline-system",
+      "featured": {
+        "src": "projects/reservasuno/cover.png",
+        "type": "image",
+        "alt": "ReservasUno"
+      },
+      "title": "ReservasUno · Sistema de reservas aéreas",
+      "brief_description": "Plataforma web y API REST para la gestión de vuelos y reservas aéreas, con autenticación y flujo completo de búsqueda y selección.",
+      "complete_description": "ReservasUno es un proyecto académico de sistema de reservas aéreas que permite a los usuarios buscar vuelos, seleccionar trayectos, gestionar reservas y consultar información asociada. El proyecto integra un frontend web con una API REST desarrollada en Spring Boot, autenticación basada en JWT, transferencia de datos con DTOs y persistencia en PostgreSQL. Fue desarrollado como proyecto de aprendizaje enfocado en arquitectura backend y buenas prácticas iniciales.",
+      "role": "Backend Developer",
+      "architecture": "Arquitectura monolítica en capas (Controller · Service · Repository)",
+      "tech": [
+        {
+          "icon": "Java",
+          "label": "Java"
+        },
+        {
+          "icon": "Spring",
+          "label": "Spring Boot"
+        },
+        {
+          "icon": "PostgreSQL",
+          "label": "PostgreSQL"
+        },
+        {
+          "icon": "Qicon",
+          "label": "Maven"
+        },
+        {
+          "icon": "Qicon",
+          "label": "MapStruct"
+        },
+        {
+          "icon": "Docker",
+          "label": "Docker"
+        },
+        {
+          "icon": "Qicon",
+          "label": "JWT"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "projects/reservasuno/01-api-test-endpoint-login.png",
+          "alt": "Api test endpoint login",
+          "type": "image"
+        },
+        {
+          "src": "projects/reservasuno/02-api-test-get-endpoint-flights.png",
+          "alt": "Api test (get) endpoint flights",
+          "type": "image"
+        },
+        {
+          "src": "projects/reservasuno/03-test-de-busqueda-en-interfaz-grafica.png",
+          "alt": "Test de búsqueda en interfaz gráfica",
+          "type": "image"
+        },
+        {
+          "src": "projects/reservasuno/04-resultados-de-busqueda-en-interfaz-grafica.png",
+          "alt": "Resultados de búsqueda en interfaz gráfica",
+          "type": "image"
+        },
+        {
+          "src": "projects/reservasuno/05-vuelos-disponibles.png",
+          "alt": "Vuelos disponibles",
+          "type": "image"
+        },
+        {
+          "src": "projects/reservasuno/06-buscar-vuelo-por-cedula-de-cliente.png",
+          "alt": "Buscar vuelo por cédula de cliente",
+          "type": "image"
+        },
+        {
+          "src": "projects/reservasuno/07-intrerfaz-para-login.png",
+          "alt": "Intrerfaz para login",
+          "type": "image"
+        }
+      ],
+      "challenges": [
+        "Diseño del modelo de datos para vuelos, reservas y pasajeros",
+        "Implementación de autenticación y autorización con JWT",
+        "Integración entre frontend y API REST",
+        "Mapeo de entidades a estructuras de transferencia de datos"
+      ],
+      "impact": "Proyecto base sólido para comprender el desarrollo de APIs REST con Spring Boot, integrando seguridad, persistencia y comunicación con un frontend funcional.",
+      "learnings": [
+        "Arquitectura en capas con Spring Boot",
+        "Diseño de APIs REST",
+        "Manejo de dependencias con Maven",
+        "Autenticación y roles con JWT",
+        "Persistencia de datos con JPA y PostgreSQL",
+        "Mapeo de entidades con MapStruct",
+        "Buenas prácticas iniciales en backend"
+      ],
+      "links": [
+        {
+          "label": "Repositorio Server",
+          "url": "https://github.com/ldcantillom/reservasuno-backend",
+          "icon": "fa-brands fa-github"
+        },
+        {
+          "label": "Repositorio Client",
+          "url": "https://github.com/ldcantillom/reservasuno-frontend",
+          "icon": "fa-brands fa-github"
+        }
+      ],
+      "completed_at": "2024-11"
+    },
+    {
+      "id": 1,
+      "slug": "miscellaneousello-online-store",
+      "featured": {
+        "src": "projects/miscelanea-ello/cover.png",
+        "type": "image",
+        "alt": "Miscelanea Ello · Tienda online"
+      },
+      "title": "Miscelanea Ello · Tienda online",
+      "brief_description": "Tienda online desarrollada en PHP bajo el patrón MVC, con gestión completa de productos, usuarios y pedidos.",
+      "complete_description": "MiscellaneousEllo es una tienda online desarrollada como proyecto académico en el programa de Análisis y Desarrollo de Software del SENA. El sistema implementa un CRUD completo para productos, usuarios y pedidos, integrando validaciones exhaustivas, persistencia de datos en MySQL y envío automático de correos electrónicos para notificaciones. El proyecto sigue el patrón MVC, garantizando una separación clara de responsabilidades y un código mantenible.",
+      "role": "Backend Developer · Frontend Developer",
+      "architecture": "Arquitectura MVC (Model · View · Controller)",
+      "tech": [
+        {
+          "icon": "Php",
+          "label": "PHP"
+        },
+        {
+          "icon": "MySQL",
+          "label": "MySQL"
+        },
+        {
+          "icon": "Qicon",
+          "label": "SQL"
+        },
+        {
+          "icon": "Qicon",
+          "label": "XAMPP"
+        },
+        {
+          "icon": "Qicon",
+          "label": "PHP Mail"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "projects/miscelanea-ello/01-video-demo-miscelaneaello.mp4",
+          "alt": "Video Demo MiscelaneaEllo",
+          "type": "video"
+        }
+      ],
+      "challenges": [
+        "Implementación correcta del patrón MVC en PHP puro",
+        "Validaciones completas en operaciones CRUD",
+        "Gestión de relaciones entre productos, usuarios y pedidos",
+        "Envío automático de correos electrónicos desde el backend"
+      ],
+      "impact": "Consolidación de conocimientos en desarrollo web backend con PHP, aplicando buenas prácticas, validaciones y arquitectura MVC en un proyecto funcional.",
+      "learnings": [
+        "Aplicación práctica del patrón MVC",
+        "Integración de bases de datos relacionales en aplicaciones web",
+        "Diseño e implementación de CRUD completos",
+        "Gestión de flujo de datos y lógica de negocio",
+        "Configuración de entornos locales con XAMPP"
+      ],
+      "links": [
+        {
+          "label": "Repositorio",
+          "url": "https://github.com/leoncantillo/MiscelaneaELLO",
+          "icon": "fa-brands fa-github"
+        }
+      ],
+      "completed_at": "2023-07"
+    }
+  ],
+  "skills": [
+    {
+      "title": "Servidor",
+      "modifier": "server",
+      "skills": [
+        {
+          "icon": "C",
+          "label": "C"
+        },
+        {
+          "icon": "Cpp",
+          "label": "C++"
+        },
+        {
+          "icon": "Java",
+          "label": "Java"
+        },
+        {
+          "icon": "Kotlin",
+          "label": "Kotlin"
+        },
+        {
+          "icon": "Spring",
+          "label": "Spring Boot"
+        },
+        {
+          "icon": "TypeScript",
+          "label": "TypeScript"
+        },
+        {
+          "icon": "Nodejs",
+          "label": "NodeJs"
+        },
+        {
+          "icon": "Expressjs",
+          "label": "ExpressJs"
+        },
+        {
+          "icon": "MySQL",
+          "label": "MySQL"
+        },
+        {
+          "icon": "PostgreSQL",
+          "label": "PostgreSQL"
+        },
+        {
+          "icon": "Php",
+          "label": "PHP"
+        }
+      ]
+    },
+    {
+      "title": "Cliente",
+      "modifier": "client",
+      "skills": [
+        {
+          "icon": "JavaScript",
+          "label": "JavaScript"
+        },
+        {
+          "icon": "React",
+          "label": "React"
+        },
+        {
+          "icon": "Threejs",
+          "label": "ThreeJs"
+        }
+      ]
+    },
+    {
+      "title": "Herramientas",
+      "modifier": "tools",
+      "skills": [
+        {
+          "icon": "Git",
+          "label": "Git"
+        },
+        {
+          "icon": "Docker",
+          "label": "Docker"
+        },
+        {
+          "icon": "Postman",
+          "label": "Postman"
+        },
+        {
+          "icon": "Vite",
+          "label": "Vite"
+        },
+        {
+          "icon": "WordPress",
+          "label": "Wordpress"
+        }
+      ]
+    }
+  ]
+}
