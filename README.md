@@ -52,7 +52,7 @@ El sitio muestra primero el snapshot incluido en el build y lo reemplaza cuando 
 
 - Si la API tarda, está caída o responde vacío o mal formado, se conserva el snapshot.
 - Un enlace directo a un proyecto que solo existe en la API muestra un estado de carga (se espera hasta 90 segundos).
-- Sin `VITE_API_URL` no se hace ninguna petición: **el build usa solo el snapshot**.
+- Sin `VITE_API_URL` no se hace ninguna petición y se usa solo el snapshot. El build de producción la toma de `.env.production`.
 
 El snapshot se actualiza a mano y se sube al repositorio; `build` y `deploy` no lo regeneran:
 
