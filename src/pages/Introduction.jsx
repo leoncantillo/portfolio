@@ -27,7 +27,7 @@ const Introduction = () => {
         <ul className="hero__networks">
           <li>
             <a className="hero__networks-button hero__networks-button--download button"
-              href="https://drive.google.com/file/d/1Vr17q0D9UbWQiQGSBsDmB4rlChUPic15/view?usp=sharing" target="_blank" rel="noopener noreferrer">
+              href="https://cvmaker-web-ig7f.onrender.com/#/p/leon-cantillo">
               <i className="fa-solid fa-download"></i> Descargar CV</a>
           </li>
           <li>
