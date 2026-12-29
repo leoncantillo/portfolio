@@ -94,7 +94,7 @@ const ProjectDetails = () => {
               alt={project.featured.alt}
             />
           </picture>
-          <PixelGlitchImage imgRef={featuredImgRef} />
+          <PixelGlitchImage key={project.featured.src} imgRef={featuredImgRef} />
         </button>
 
         <h1>{project.title}</h1>
