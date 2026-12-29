@@ -1,8 +1,9 @@
 import '../styles/TechItem.scss';
-import { Qicon } from '../assets/TechLogos';
+import * as TechLogos from '../assets/TechLogos';
 
-const TechItem = ({ icon: Icon, label, className = "" }) => {
-  const IconToRender = Icon || (label ? Qicon : null);
+// `icon` is the export name of a logo in TechLogos.
+const TechItem = ({ icon, label, className = "" }) => {
+  const IconToRender = Object.hasOwn(TechLogos, icon) ? TechLogos[icon] : TechLogos.Qicon;
   return (
     <div className={"tech__item " + className}>
       <IconToRender />

@@ -1,4 +1,4 @@
-import { projects } from "../portfolio-data/projects.data";
+import { usePortfolio } from "../context/PortfolioContext";
 import { Link, Navigate, useParams } from "react-router-dom";
 import PixelGlitchImage from '../components/PixelGlitchImage';
 import { useEffect, useRef, useState } from "react";
@@ -10,6 +10,7 @@ import ImageCarousel from "../components/ImageCarousel";
 
 const ProjectDetails = () => {
   const { slug } = useParams();
+  const { projects } = usePortfolio();
   const featuredImgRef = useRef();
   const [openGallery, setOpenGallery] = useState(false);
   const [indexGallery, setIndexGallery] = useState(0);
@@ -31,7 +32,7 @@ const ProjectDetails = () => {
   }
 
   const currentIndex = projects.findIndex(
-    (p) => p.id === project.id
+    (p) => p.slug === project.slug
   );
 
   const prevProject =
