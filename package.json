@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "lint:fix": "eslint --fix",
     "preview": "vite preview",
-    "snapshot": "node scripts/update-snapshot.mjs"
+    "snapshot": "node scripts/update-snapshot.mjs",
+    "test": "node --test"
   },
   "dependencies": {
     "react": "^19.1.0",

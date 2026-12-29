@@ -4,6 +4,7 @@ import PixelGlitchImage from '../components/PixelGlitchImage';
 import { useEffect, useRef, useState } from "react";
 import MediaFullScreenViewer from "../components/MediaFullScreenViewer";
 import TechItem from '../components/TechItem';
+import CompletionDate from '../components/CompletionDate';
 import Layout from "../components/Layout";
 import '../styles/ProjectDetails.scss';
 import ImageCarousel from "../components/ImageCarousel";
@@ -99,6 +100,7 @@ const ProjectDetails = () => {
         <h1>{project.title}</h1>
         <p>{project.complete_description}</p>
         <p className="project-details__role">{project.role}</p>
+        <CompletionDate className="project-details__date" month={project.completed_at} />
       </header>
 
       {/* Arquitectura */}

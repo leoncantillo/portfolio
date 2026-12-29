@@ -48,6 +48,11 @@
         font-weight: 600;
     }
 
+    .project-details__date {
+        font-size: .875rem;
+        opacity: .75;
+    }
+
     .project-details__list{
         display: flex;
             flex-wrap: wrap-reverse;
