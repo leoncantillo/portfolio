@@ -10,7 +10,7 @@ import ImageCarousel from "../components/ImageCarousel";
 
 const ProjectDetails = () => {
   const { slug } = useParams();
-  const { projects } = usePortfolio();
+  const { projects, projectsStatus } = usePortfolio();
   const featuredImgRef = useRef();
   const [openGallery, setOpenGallery] = useState(false);
   const [indexGallery, setIndexGallery] = useState(0);
@@ -19,15 +19,35 @@ const ProjectDetails = () => {
     (p) => p.slug === `${slug}`
   );
 
+  // Depends on the slug, not the object: refreshed data must not move the reader.
+  const hasProject = Boolean(project);
+
   useEffect(() => {
-    if (!project) return;
+    if (!hasProject) return;
     window.scrollTo({
       top: 0,
       behavior: "smooth"
     });
-  }, [project]);
+  }, [slug, hasProject]);
 
   if (!project) {
+    if (projectsStatus === "loading") {
+      return (
+        <Layout as="main" className="project-details">
+          <p role="status">Cargando proyecto…</p>
+        </Layout>
+      );
+    }
+
+    if (projectsStatus === "error") {
+      return (
+        <Layout as="main" className="project-details">
+          <p role="alert">No se pudo cargar el proyecto. Inténtalo de nuevo más tarde.</p>
+          <Link to="/">Volver al inicio</Link>
+        </Layout>
+      );
+    }
+
     return <Navigate to="/404" replace />;
   }
 
