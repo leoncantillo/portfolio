@@ -1,6 +1,100 @@
 {
   "projects": [
     {
+      "id": 6,
+      "slug": "vitalink-medical-campaigns",
+      "featured": {
+        "src": "projects/vitalink/cover.png",
+        "type": "image",
+        "alt": "VitaLink: React, API Gateway, microservicios y PostgreSQL"
+      },
+      "title": "VitaLink",
+      "brief_description": "Arquitectura de microservicios para campañas solidarias de pacientes con enfermedades de alto costo: requisitos, diseño y un prototipo parcial del backend.",
+      "complete_description": "VitaLink es un proyecto académico de Arquitectura de Software (Universidad del Magdalena). Plantea una plataforma para que pacientes de Santa Marta y sus familias creen campañas de apoyo, con la validación de entidades de salud. Participan pacientes, familiares, donantes, entidades de salud y administradores. Se especificaron 24 requisitos funcionales y 11 no funcionales, se diseñó la arquitectura y se construyó un prototipo parcial del backend: no es un producto terminado. Las imágenes indican si corresponden al diseño o al prototipo.",
+      "role": "Backend Developer · Servicio de autenticación · Proyecto en equipo de 5 personas",
+      "architecture": "Microservicios en Java detrás de un API Gateway, con servlets sobre Tomcat y PostgreSQL; cada servicio se organiza en capas (controlador, servicio y persistencia). El diseño contempla además un cliente en React, un servicio de notificaciones y una base de datos por servicio. En el prototipo hay nueve servicios, varios comparten base de datos y las notificaciones no se implementaron.",
+      "tech": [
+        {
+          "icon": "Java",
+          "label": "Java"
+        },
+        {
+          "icon": "Qicon",
+          "label": "Apache Tomcat"
+        },
+        {
+          "icon": "PostgreSQL",
+          "label": "PostgreSQL"
+        }
+      ],
+      "gallery": [
+        {
+          "src": "projects/vitalink/01-diagrama-despliegue.png",
+          "alt": "Diseño: diagrama de despliegue",
+          "type": "image"
+        },
+        {
+          "src": "projects/vitalink/02-diagrama-paquetes-auth.png",
+          "alt": "Diseño: paquetes del servicio de autenticación",
+          "type": "image"
+        },
+        {
+          "src": "projects/vitalink/03-diagrama-clases.png",
+          "alt": "Diseño: diagrama de clases",
+          "type": "image"
+        },
+        {
+          "src": "projects/vitalink/04-modelo-logico.png",
+          "alt": "Diseño: modelo entidad-relación lógico",
+          "type": "image"
+        },
+        {
+          "src": "projects/vitalink/05-mockup-inicio.png",
+          "alt": "Diseño: mockup de la página de inicio",
+          "type": "image"
+        },
+        {
+          "src": "projects/vitalink/06-mockup-registro.png",
+          "alt": "Diseño: mockup del registro",
+          "type": "image"
+        },
+        {
+          "src": "projects/vitalink/07-prototipo-autenticacion.png",
+          "alt": "Prototipo: registro e inicio de sesión a través del API Gateway",
+          "type": "image"
+        },
+        {
+          "src": "projects/vitalink/08-prototipo-campanas.png",
+          "alt": "Prototipo: creación de una campaña",
+          "type": "image"
+        },
+        {
+          "src": "projects/vitalink/09-prototipo-donacion.png",
+          "alt": "Prototipo: registro de una donación",
+          "type": "image"
+        },
+        {
+          "src": "projects/vitalink/10-prototipo-composicion.png",
+          "alt": "Prototipo: el gateway combina las respuestas de dos servicios",
+          "type": "image"
+        }
+      ],
+      "challenges": [
+        "Repartir el dominio en servicios y exponerlos mediante un único punto de entrada.",
+        "Componer respuestas: el gateway reemplaza identificadores por los datos que entrega otro servicio.",
+        "Mantener la coherencia entre el diseño y lo construido: la validación médica existe como servicio, pero todavía no condiciona las donaciones."
+      ],
+      "impact": "Ejercicio académico de principio a fin, desde los requisitos hasta un prototipo ejecutable, que permite contrastar las decisiones de diseño con su implementación.",
+      "learnings": [
+        "Separar en servicios no basta: compartir bases de datos mantiene el acoplamiento.",
+        "La seguridad se diseña desde el inicio: hoy usaría bcrypt o Argon2 para las contraseñas, tokens de sesión y control de acceso en el gateway.",
+        "Las reglas de negocio críticas necesitan pruebas que confirmen que se cumplen entre servicios.",
+        "Un contrato uniforme de respuestas y códigos HTTP simplifica el gateway y sus clientes."
+      ],
+      "links": [],
+      "completed_at": "2025-11"
+    },
+    {
       "id": 3,
       "slug": "3d-solar-system",
       "featured": {
